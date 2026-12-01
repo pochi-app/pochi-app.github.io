@@ -1,5 +1,5 @@
 {
-  "latest": { "mac": "0.9.17" },
+  "latest": { "mac": "0.9.18" },
   "need": [
     { "claude_from": "7.37095.0", "mac_min": "0.9.15" }
   ]
