@@ -1,6 +1,7 @@
 {
   "latest": { "mac": "0.9.24" },
   "need": [
-    { "claude_from": "7.37095.0", "mac_min": "0.9.15" }
+    { "claude_from": "7.37095.0", "mac_min": "0.9.15" },
+    { "claude_from": "19.39161.7", "mac_min": "0.9.24" }
   ]
 }
